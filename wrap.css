@@ -13,7 +13,7 @@ h2{
     margin-left: 430px;
     font-size: 40px;
     text-align: center;
-    margin-bottom: 150px;
+    margin-bottom: 70px;
 }
 h3{
     color: white;
@@ -34,12 +34,29 @@ a{
     color: palegoldenrod;
     background-color: darkgreen;
     text-align: center;
-    margin: 250px;
-    font-size: 50px;
+    margin-left: 430px;
+    font-size: 80px;
 }
 #two{
     color: palegoldenrod;
     background-color: darkgreen;
     text-align: center;
-    font-size: 50px;
+    margin-left: 430px;
+    font-size: 80px;
+}
+#two:hover{
+    color: darkslategray;
+    background-color: goldenrod;
+    font-size: 90px;
+    padding: 10px;
+    margin-left: 395px;
+    
+}
+#one:hover{
+    color: darkslategray;
+    background-color: goldenrod;
+    font-size: 90px;
+    padding: 10px;
+    margin-left: 395px;
+    
 }
